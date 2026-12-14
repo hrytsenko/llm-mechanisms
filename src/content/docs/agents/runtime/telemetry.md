@@ -3,7 +3,7 @@ title: "Telemetry"
 description: "Telemetry is the operational signal an agent emits as traces, metrics, and logs."
 tier: foundational
 sidebar:
-  order: 1
+  order: 2
 ---
 
 Telemetry is the operational signal an agent emits as traces, metrics, and logs.

@@ -3,7 +3,7 @@ title: "Sandbox"
 description: "A sandbox is the inner boundary around the code and commands the agent executes."
 tier: situational
 sidebar:
-  order: 2
+  order: 3
 ---
 
 A sandbox is the inner boundary around the code and commands the agent executes.

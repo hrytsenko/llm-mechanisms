@@ -45,7 +45,6 @@ export default defineConfig({
 						group('State', 'agents/state'),
 						group('Control', 'agents/control'),
 						group('Runtime', 'agents/runtime'),
-						group('Insight', 'agents/insight'),
 					],
 				},
 				{ label: 'Trends', slug: 'trends' },

@@ -1,12 +1,12 @@
 ---
-title: "Sessions"
-description: "Sessions record the history of the agent loop — messages, tool calls, and their results."
+title: "Session"
+description: "A session records the history of the agent loop — messages, tool calls, and their results."
 tier: foundational
 sidebar:
   order: 1
 ---
 
-Sessions record the history of the agent loop — messages, tool calls, and their results.
+A session records the history of the agent loop — messages, tool calls, and their results.
 
 Harnesses persist sessions in local (disk) or remote (database) stores so you can reuse them later. The two primary scenarios are continuing (or resuming) a session to keep working with prior context, and forking a session to explore an alternative without losing the original.
 
@@ -14,6 +14,7 @@ Harnesses persist sessions in local (disk) or remote (database) stores so you ca
 
 - A session persists conversation events, not environment changes such as file edits.
 - Harnesses use compaction on long sessions to manage context size.
+- Review sessions to evaluate the path the agent took, not just its final output.
 
 ## Specifics
 
@@ -23,6 +24,6 @@ Harnesses persist sessions in local (disk) or remote (database) stores so you ca
 
 ## References
 
-- [Sessions | Anthropic](https://code.claude.com/docs/en/agent-sdk/sessions)
-- [Sessions | OpenAI](https://openai.github.io/openai-agents-python/sessions/)
-- [Sessions | Google](https://adk.dev/sessions/session/)
+- [Session | Anthropic](https://code.claude.com/docs/en/agent-sdk/sessions)
+- [Session | OpenAI](https://openai.github.io/openai-agents-python/sessions/)
+- [Session | Google](https://adk.dev/sessions/session/)

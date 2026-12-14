@@ -117,8 +117,7 @@ Mechanisms you use to create autonomous agents.
 - **Capability**: giving the agent actions and expertise, and delegating focused subtasks.
 - **State**: recording a session and carrying knowledge across sessions.
 - **Control**: intercepting the agent's actions and validating its content.
-- **Runtime**: hosting the agent process and isolating what it executes.
-- **Insight**: observing the agent's runs and evaluating their quality.
+- **Runtime**: hosting the agent process, observing its operation, and isolating what it executes.
 
 ---
 
@@ -158,8 +157,8 @@ Giving the agent actions and expertise, and delegating focused subtasks.
 
 Recording a session and carrying knowledge across sessions.
 
-- **Sessions**\
-  Sessions record the history of the agent loop: messages, tool calls, and their results.
+- **Session**\
+  A session records the history of the agent loop: messages, tool calls, and their results.
 - **Memory**\
   Memory lets an agent carry knowledge between sessions instead of starting fresh each run.
 
@@ -184,24 +183,11 @@ Intercepting the agent's actions and validating its content.
 
 # Runtime
 
-Hosting the agent process and isolating what it executes.
+Hosting the agent process, observing its operation, and isolating what it executes.
 
 - **Deployment**\
   Deployment is the outer boundary around the whole agent, where its process runs.
-- **Sandbox**\
-  A sandbox is the inner boundary around the code and commands the agent executes.
-
----
-
-<!-- _header: Agents -->
-
-# Insight
-
-Observing the agent's runs and evaluating their quality.
-
 - **Telemetry**\
   Telemetry is the operational signal an agent emits as traces, metrics, and logs.
-- **Trajectories**\
-  A trajectory is the recorded path the agent took to produce its output.
-- **Evaluations**\
-  Evaluation grades an agent's runs against a definition of success.
+- **Sandbox**\
+  A sandbox is the inner boundary around the code and commands the agent executes.
