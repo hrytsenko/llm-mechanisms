@@ -1,12 +1,12 @@
 ---
 title: "Loop"
-description: "The agent loop repeats model decisions and their actions until the task is done."
+description: "The agent loop alternates model decisions and actions until the task is done."
 tier: foundational
 sidebar:
   order: 2
 ---
 
-The agent loop repeats model decisions and their actions until the task is done.
+The agent loop alternates model decisions and actions until the task is done.
 
 The default framing is Thought → Action → Observation (ReAct): the model reasons, requests an action, and observes the result the harness returns as new context. Under the hood it's a plain while loop, which ends when the agent completes the task or reaches the turn limit.
 

@@ -5,13 +5,15 @@
   "private": true,
   "license": "MIT",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
-    "astro": "astro"
+    "site": "astro dev",
+    "deck": "marp --server",
+    "build": "astro build && marp"
   },
   "dependencies": {
     "@astrojs/starlight": "^0.42.7",
     "astro": "^7.2.10"
+  },
+  "devDependencies": {
+    "@marp-team/marp-cli": "^4.5.1"
   }
 }

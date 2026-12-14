@@ -1,12 +1,12 @@
 ---
 title: "Prompt caching"
-description: "Prompt caching reduces the latency and cost of requests by reusing a precomputed prompt prefix."
+description: "Prompt caching reuses a precomputed prompt prefix to reduce latency and cost."
 tier: situational
 sidebar:
   order: 3
 ---
 
-Prompt caching reduces the latency and cost of requests by reusing a precomputed prompt prefix.
+Prompt caching reuses a precomputed prompt prefix to reduce latency and cost.
 
 The cached prefix is the stable head of the prompt — system instructions, tool definitions, inlined documents — with changing content placed after it; any change within the prefix invalidates the cache from that point on. Cache entries expire after a short idle window by default, refreshed on each hit.
 

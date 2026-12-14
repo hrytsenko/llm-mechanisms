@@ -1,12 +1,12 @@
 ---
 title: "Skills"
-description: "A skill is a package of on-demand instructions for the agent to carry out a domain-specific task."
+description: "A skill is a package of on-demand instructions to carry out a domain-specific task."
 tier: situational
 sidebar:
   order: 2
 ---
 
-A skill is a package of on-demand instructions for the agent to carry out a domain-specific task.
+A skill is a package of on-demand instructions to carry out a domain-specific task.
 
 A skill has three layers, loaded through progressive disclosure: metadata with a trigger that tells the model when to invoke it, loaded at startup; a body of instructions, loaded when the model decides the skill applies; and bundled resources, loaded only when the task requires them. Until it is needed, a skill costs almost nothing, which lets it carry deep domain knowledge while keeping the context small.
 

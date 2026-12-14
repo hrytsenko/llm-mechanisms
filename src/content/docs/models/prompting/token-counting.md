@@ -1,12 +1,12 @@
 ---
 title: "Token counting"
-description: "Token counting measures how many input tokens a request will consume before sending it."
+description: "Token counting measures a request's input tokens before it is sent."
 tier: situational
 sidebar:
   order: 4
 ---
 
-Token counting measures how many input tokens a request will consume before sending it.
+Token counting measures a request's input tokens before it is sent.
 
 Platforms provide a dedicated operation to count tokens. It accepts the same request body as a generation call — system instructions, tool definitions, conversation state, the new turn — and counts both text and multimodal content (images, PDFs).
 

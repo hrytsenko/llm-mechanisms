@@ -1,12 +1,12 @@
 ---
 title: "File input"
-description: "File input lets the model process file content or use it as grounding during generation."
+description: "File input lets the model process files or use them as grounding."
 tier: situational
 sidebar:
   order: 1
 ---
 
-File input lets the model process file content or use it as grounding during generation.
+File input lets the model process files or use them as grounding.
 
 For small, one-off files, platforms support inline delivery as base64; for large or reused files, a Files API lets you upload once and reference it many times; and a URL lets the model fetch the file directly.
 

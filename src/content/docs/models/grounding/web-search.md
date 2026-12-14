@@ -1,12 +1,12 @@
 ---
 title: "Web search"
-description: "Web search grounds the model's answer in live information from the internet."
+description: "Web search lets the model ground its answer in live information."
 tier: situational
 sidebar:
-  order: 3
+  order: 4
 ---
 
-Web search grounds the model's answer in live information from the internet.
+Web search lets the model ground its answer in live information.
 
 Platforms provide a server-side web search tool that returns results with source citations, letting models overcome the knowledge cutoff and reduce hallucination. A related web fetch tool reads a specific URL directly rather than discovering sources through search.
 

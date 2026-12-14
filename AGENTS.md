@@ -20,6 +20,10 @@ References give one link per vendor, in the order Anthropic, OpenAI, Google, ski
 
 The trends page has one section per version, newest first, headed like "As of November 2026 (0.2.0)". Until the version bump, the next version's section is headed like "Ongoing (0.3.0)" and collects trends as they land; the bump dates it with the month of the bump. A section lists at most five trends that the version's updates reflect, such as vendors adopting or retiring the same mechanism; changes by a single vendor and editorial changes don't count. A trend starts with its mechanism, linked while the mechanism page exists, and names the change without explaining the mechanism.
 
+## Deck
+
+The deck presents the site, which people then read on their own. It opens with the scope checks. For each catalog, it has a slide that lists the groups, then a slide for each group, in sidebar order, with the definition of each mechanism. Tiers, tendencies, and trends stay on the site. A slide is not a copy of a page but serves the presentation: it can reword, summarize, and reorder the content, but it cannot contradict or extend it. When a slide needs something that the site does not say, the site changes first, and when the site changes, the slides that depend on it change too.
+
 ## Prose
 
 Describe what platforms do in plain prose, without API identifiers such as field, parameter, or operation names. Names of products, libraries, and files, such as `tiktoken` or `AGENTS.md`, are fine. Refer to mechanisms as mechanisms, not as terms or concepts.

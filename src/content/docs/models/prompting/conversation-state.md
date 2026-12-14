@@ -1,12 +1,12 @@
 ---
 title: "Conversation state"
-description: "Conversation state is the message history that gives the model context from prior turns."
+description: "Conversation state carries the previous turns of a conversation into the next request."
 tier: foundational
 sidebar:
   order: 2
 ---
 
-Conversation state is the message history that gives the model context from prior turns.
+Conversation state carries the previous turns of a conversation into the next request.
 
 Models are stateless by nature, so they expect the full conversation state on each request. The conversation state is managed either by client or server. Client-side management means the application builds and resends the state on each request. Server-side management means the platform stores the state and returns a reference that the application passes back with the next request.
 

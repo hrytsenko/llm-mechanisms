@@ -1,12 +1,12 @@
 ---
 title: "Context window"
-description: "The context window is the most tokens a model can handle, input and output combined."
+description: "The context window limits the combined input and output tokens of a single request."
 tier: foundational
 sidebar:
   order: 1
 ---
 
-The context window is the most tokens a model can handle, input and output combined.
+The context window limits the combined input and output tokens of a single request.
 
 The input combines system instructions, tool definitions, conversation state, and the new turn; the output, including internal reasoning, fills the rest. Models process input tokens in parallel but generate output tokens one by one, which is why output tokens cost more. Windows reach ~1M tokens on frontier and economy models alike.
 

@@ -3,7 +3,7 @@ title: "File search"
 description: "File search lets the model retrieve from a body of documents and cite them."
 tier: situational
 sidebar:
-  order: 4
+  order: 3
 ---
 
 File search lets the model retrieve from a body of documents and cite them.

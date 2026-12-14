@@ -1,12 +1,12 @@
 ---
 title: "Structured outputs"
-description: "Structured outputs constrain a model's response to strictly conform to a supplied schema."
-tier: foundational
+description: "Structured outputs constrain the model's response to a supplied schema."
+tier: situational
 sidebar:
-  order: 2
+  order: 3
 ---
 
-Structured outputs constrain a model's response to strictly conform to a supplied schema.
+Structured outputs constrain the model's response to a supplied schema.
 
 Platforms apply structured outputs to both responses and tool call arguments. Under the hood, the platform compiles the schema into a grammar that constrains generation, which adds latency on the first call with a new schema; later calls reuse the cached grammar.
 

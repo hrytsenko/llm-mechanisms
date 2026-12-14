@@ -2,7 +2,7 @@
 
 Fundamental mechanisms for building with models and agents, compared across Anthropic, OpenAI, and Google.
 
-Published at [LLM Mechanisms](https://hrytsenko.github.io/llm-mechanisms/).
+Published at [LLM Mechanisms](https://hrytsenko.github.io/llm-mechanisms/), with a [slide deck](https://hrytsenko.github.io/llm-mechanisms/deck/).
 
 ## Content
 
@@ -10,10 +10,12 @@ Published at [LLM Mechanisms](https://hrytsenko.github.io/llm-mechanisms/).
 src/content/docs/
   index.mdx             # home
   <catalog>/
-    index.mdx           # catalog overview
+    index.mdx           # catalog page
     <group>/
       <mechanism>.md    # mechanism page
-  trends.mdx            # trends
+  trends.mdx            # trends page
+deck/
+  index.md              # slides
 ```
 
 - **Catalog:** Groups of mechanisms for building with either models or agents.
@@ -24,7 +26,9 @@ src/content/docs/
 
 ```sh
 npm install
-npm run dev                 # run at http://localhost:4321/llm-mechanisms/
+npm run site                # run site
+npm run deck                # run deck
+npm run build               # build site and deck
 pre-commit install          # install hooks
 pre-commit run --all-files  # run hooks
 ```
