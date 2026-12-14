@@ -18,7 +18,7 @@ A mechanism page opens with a definition short enough to scan in the mechanism l
 
 References give one link per vendor, in the order Anthropic, OpenAI, Google, skipping a vendor only when it doesn't document the mechanism, and more links only for aspects the page describes. Links go to developer guides, not API references, migration guides, or changelogs: the page dedicated to the mechanism, or a broader guide when none exists. Each link is labeled "Label | Vendor", with the mechanism's title for a dedicated page, a shortened title for a broader page, such as "Messages API", and the aspect for an additional link, such as "Tool search".
 
-The trends page has one section per version, newest first, headed like "As of November 2026 (0.2.0)". A section lists at most five trends that the version's updates reflect, such as vendors adopting or retiring the same mechanism; changes by a single vendor and editorial changes don't count. A trend starts with its mechanism, linked while the mechanism page exists, and names the change without explaining the mechanism.
+The trends page has one section per version, newest first, headed like "As of November 2026 (0.2.0)". Until the version bump, the next version's section is headed like "Ongoing (0.3.0)" and collects trends as they land; the bump dates it with the month of the bump. A section lists at most five trends that the version's updates reflect, such as vendors adopting or retiring the same mechanism; changes by a single vendor and editorial changes don't count. A trend starts with its mechanism, linked while the mechanism page exists, and names the change without explaining the mechanism.
 
 ## Prose
 
