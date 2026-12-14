@@ -1,20 +1,19 @@
 ---
 title: "Hooks"
-description: "Hooks are deterministic callbacks on agent actions such as tool calling and subagent spawning."
+description: "Hooks are deterministic callbacks on agent actions."
 tier: foundational
 sidebar:
   order: 1
 ---
 
-Hooks are deterministic callbacks on agent actions such as tool calling and subagent spawning.
+Hooks are deterministic callbacks on agent actions.
 
 Hooks come in pairs around each action: a pre-hook runs before it, while the action can still be stopped, and a post-hook runs after it, once the result is known. Because a hook is code that runs on every action the model chooses, it enforces constraints that model instructions can only suggest.
 
 ## Considerations
 
-- Guard the effect, not just the tool — a hook on file edits misses the same change made through a shell command.
+- Guard the effect, not just the tool — a shell command can make the same change as a file edit.
 - When denying an action, return a clear reason — the model sees it and can adapt.
-- Keep hooks fast; the loop waits on them.
 
 ## Specifics
 

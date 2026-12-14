@@ -171,11 +171,11 @@ Recording a session and carrying knowledge across sessions.
 Intercepting the agent's actions and validating its content.
 
 - **Hooks**\
-  Hooks are deterministic callbacks on agent actions such as tool calling and subagent spawning.
-- **Approvals**\
-  Approvals route a decision on a model's chosen action to a human.
+  Hooks are deterministic callbacks on agent actions.
 - **Guardrails**\
-  Guardrails validate the content the model consumes and produces.
+  Guardrails are semantic checks on the model's input and output.
+- **Approvals**\
+  Approvals are human decisions on the model's chosen actions.
 
 ---
 
