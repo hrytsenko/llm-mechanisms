@@ -12,9 +12,8 @@ Internal reasoning trades tokens for higher quality on hard, multi-step tasks. U
 
 ## Considerations
 
-- Reasoning tokens count toward the context window.
 - Use effort levers to steer reasoning depth and token consumption.
-- Return reasoning blocks during a tool call to preserve the model's chain of thought.
+- When resending the conversation, return reasoning unmodified to preserve the model's chain of thought.
 
 ## Specifics
 
