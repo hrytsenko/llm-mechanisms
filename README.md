@@ -1,6 +1,6 @@
 # LLM Mechanisms
 
-Fundamental mechanisms for building with LLMs and agents, compared across Anthropic, OpenAI, and Google.
+Fundamental mechanisms for building with models and agents, compared across Anthropic, OpenAI, and Google.
 
 Published at [LLM Mechanisms](https://hrytsenko.github.io/llm-mechanisms/).
 
@@ -16,7 +16,7 @@ src/content/docs/
   trends.mdx            # trends
 ```
 
-- **Catalog:** Groups of mechanisms for building either LLM applications or agentic systems.
+- **Catalog:** Groups of mechanisms for building with either models or agents.
 - **Mechanism:** A concise description of one mechanism and how vendors offer it.
 - **Trends:** Industry trends that bring vendors closer together, listed by version.
 

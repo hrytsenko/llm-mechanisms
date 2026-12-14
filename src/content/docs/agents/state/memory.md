@@ -19,7 +19,7 @@ There are two recognizable types: reference memory (read-only, authored by you) 
 
 - Anthropic loads reference memory from user and project folders, and lets the agent write learned memory as notes during the session, loading their index at startup.
 - OpenAI injects a memory summary into a sandboxed agent's prompt, leaving details in workspace files, and distills and consolidates memory in two phases after the session, with recency-based forgetting.
-- Google provides a memory tool the agent uses to read learned memory by semantic search, and a memory service where an LLM extracts and consolidates memories from a completed session.
+- Google provides a memory tool the agent uses to read learned memory by semantic search, and a memory service where a model extracts and consolidates memories from a completed session.
 
 ## References
 

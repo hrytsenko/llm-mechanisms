@@ -20,20 +20,20 @@ export default defineConfig({
 		starlight({
 			title: 'LLM Mechanisms',
 			description:
-				'Fundamental mechanisms for building with LLMs and agents, compared across Anthropic, OpenAI, and Google.',
+				'Fundamental mechanisms for building with models and agents, compared across Anthropic, OpenAI, and Google.',
 			social: [{ icon: 'github', label: 'GitHub', href: repo }],
 			components: { PageTitle: './src/components/PageTitle.astro' },
 			customCss: ['./src/styles/custom.css'],
 			sidebar: [
 				{
-					label: 'LLMs',
+					label: 'Models',
 					items: [
-						{ label: 'Overview', slug: 'llms' },
-						group('Prompting', 'llms/prompting'),
-						group('Generation', 'llms/generation'),
-						group('Grounding', 'llms/grounding'),
-						group('Extension', 'llms/extension'),
-						group('Execution', 'llms/execution'),
+						{ label: 'Overview', slug: 'models' },
+						group('Prompting', 'models/prompting'),
+						group('Generation', 'models/generation'),
+						group('Grounding', 'models/grounding'),
+						group('Extension', 'models/extension'),
+						group('Execution', 'models/execution'),
 					],
 				},
 				{

@@ -6,7 +6,7 @@ See [README.md](README.md) for the content layout and how to build the site.
 
 The site compares how Anthropic, OpenAI, and Google offer each mechanism, concisely enough to scan. It is a comparison, not a reference: readers find identifiers, availability, and other details in the vendor documentation.
 
-Each catalog builds on the latest offering of each vendor: the LLMs catalog on the Anthropic Messages API, the OpenAI Responses API, and the Google Interactions API, and the agents catalog on the Claude Agent SDK, the OpenAI Agents SDK, and the Google Agent Development Kit. Other developer guides of these vendors, such as Claude Code or managed hosting guides, are fine too, but superseded offerings, such as OpenAI's Chat Completions, are neither described nor linked, even where they offer more.
+Each catalog builds on the latest offering of each vendor: the models catalog on the Anthropic Messages API, the OpenAI Responses API, and the Google Interactions API, and the agents catalog on the Claude Agent SDK, the OpenAI Agents SDK, and the Google Agent Development Kit. Other developer guides of these vendors, such as Claude Code or managed hosting guides, are fine too, but superseded offerings, such as OpenAI's Chat Completions, are neither described nor linked, even where they offer more.
 
 ## Content
 

@@ -8,7 +8,7 @@ sidebar:
 
 System instructions are a high-authority channel for steering the model's reasoning.
 
-LLM APIs expose system instructions as a separate top-level parameter. The model favors them over conflicting user messages, and because they sit at the front of the prompt and rarely change, they're a primary target for prompt caching.
+Model APIs expose system instructions as a separate top-level parameter. The model favors them over conflicting user messages, and because they sit at the front of the prompt and rarely change, they're a primary target for prompt caching.
 
 ## Considerations
 
