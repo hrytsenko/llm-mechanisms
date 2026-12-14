@@ -8,7 +8,7 @@ sidebar:
 
 The context window is the most tokens a model can handle, input and output combined.
 
-Frontier models reach ~1M tokens. The application assembles the input, including system instructions, prior conversation, and new input; the output, including internal reasoning, fills the rest.
+The input combines system instructions, tool definitions, conversation state, and the new turn; the output, including internal reasoning, fills the rest. Models process input tokens in parallel but generate output tokens one by one, which is why output tokens cost more. Windows reach ~1M tokens on frontier and economy models alike.
 
 ## Considerations
 

@@ -8,7 +8,7 @@ sidebar:
 
 Prompt caching reduces the latency and cost of requests by reusing a precomputed prompt prefix.
 
-The cached prefix is the stable head of the prompt — system instructions, tool definitions, large documents — with changing content placed after it; any change within the prefix invalidates the cache from that point on. Cache entries expire after a short idle window by default, refreshed on each hit.
+The cached prefix is the stable head of the prompt — system instructions, tool definitions, inlined documents — with changing content placed after it; any change within the prefix invalidates the cache from that point on. Cache entries expire after a short idle window by default, refreshed on each hit.
 
 ## Considerations
 
@@ -19,7 +19,7 @@ The cached prefix is the stable head of the prompt — system instructions, tool
 
 - Anthropic caches only on request, either for the whole prompt or up to explicit breakpoints.
 - OpenAI caches by default, with an optional explicit-only mode.
-- Google caches implicitly; in multi-turn loops, it caches the previous request only if the new one adds at least ~2K tokens.
+- Google caches by default, with a fee for cache writes on its newest models.
 
 ## References
 

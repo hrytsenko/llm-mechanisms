@@ -8,7 +8,7 @@ sidebar:
 
 Token counting measures how many input tokens a request will consume before sending it.
 
-Platforms provide a dedicated operation to count tokens. It accepts the same request body as a generation call — system instructions, tool definitions, user message — and counts both text and multimodal content (images, PDFs).
+Platforms provide a dedicated operation to count tokens. It accepts the same request body as a generation call — system instructions, tool definitions, conversation state, the new turn — and counts both text and multimodal content (images, PDFs).
 
 ## Considerations
 
