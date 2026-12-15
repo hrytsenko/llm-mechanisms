@@ -8,11 +8,11 @@ sidebar:
 
 Approvals are human decisions on the model's chosen actions.
 
-When an action requires approval, the harness pauses and waits for a verdict — approving lets the action proceed, rejecting sends a reason back to the model, which can adapt. Because the approver is often out-of-band — a reviewer may respond hours later — the paused run must be serializable: persisted to storage and resumed later, rather than holding a process open.
+Whether an action requires approval is decided per call, often from its arguments. When it does, the harness pauses and waits for a verdict — approving lets the action proceed, rejecting sends a reason back to the model, which can adapt. Because the approver is often out-of-band — a reviewer may respond hours later — the paused run must be serializable: persisted to storage and resumed later, rather than holding a process open.
 
 ## Considerations
 
-- Reserve approvals for consequential actions — those that are irreversible or costly.
+- Reserve approvals for irreversible or costly actions — reviewers asked too often approve without reading.
 - Build notification and timeout yourself — harnesses do nothing with a stale request.
 - Re-check state on resume — what the approver saw may have changed while the run waited.
 
