@@ -158,9 +158,9 @@ Giving the agent actions and expertise, and delegating focused subtasks.
 Recording a session and carrying knowledge across sessions.
 
 - **Session**\
-  A session records the history of the agent loop: messages, tool calls, and their results.
+  A session records conversation history across runs.
 - **Memory**\
-  Memory lets an agent carry knowledge between sessions instead of starting fresh each run.
+  Memory carries knowledge across sessions.
 
 ---
 

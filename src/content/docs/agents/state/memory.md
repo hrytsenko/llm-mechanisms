@@ -1,24 +1,24 @@
 ---
 title: "Memory"
-description: "Memory lets an agent carry knowledge between sessions instead of starting fresh each run."
+description: "Memory carries knowledge across sessions."
 tier: situational
 sidebar:
   order: 2
 ---
 
-Memory lets an agent carry knowledge between sessions instead of starting fresh each run.
+Memory carries knowledge across sessions.
 
-There are two recognizable types: reference memory (read-only, authored by you) and learned memory (read-write, accumulated by the agent or platform). Reference memory is typically just files the agent reads at session start; learned memory loads through progressive disclosure — a summary or index at the start of a run, with details pulled in on demand. Writing is a separate flow: the agent records memories during the run, or the platform extracts and consolidates them after the session completes.
+There are two types: reference memory, which you author to steer the agent, and learned memory, which the agent or platform accumulates across sessions. The harness loads reference memory as instructions that stay in context on every turn. Learned memory loads through progressive disclosure: a summary or index at session start, with details pulled in on demand. Writing learned memory is a separate flow: the agent records memories during the session, or the platform extracts and consolidates them after the session completes.
 
 ## Considerations
 
-- Curate what gets written — learned memory persists into every later run, so keep it accurate and free of sensitive data.
-- Instruct the platform what to keep when it consolidates memory.
+- Review what the agent writes to learned memory — it steers every later session.
+- Instruct the platform what to keep when it consolidates memory — by default, it may prefer less relevant facts.
 
 ## Specifics
 
 - Anthropic loads reference memory from user and project folders, and lets the agent write learned memory as notes during the session, loading their index at startup.
-- OpenAI injects a memory summary into a sandboxed agent's prompt, leaving details in workspace files, and distills and consolidates memory in two phases after the session, with recency-based forgetting.
+- OpenAI injects a memory summary into a sandboxed agent's prompt, leaving details in workspace files, and distills and consolidates memory in two phases after the session.
 - Google provides a memory tool the agent uses to read learned memory by semantic search, and a memory service where a model extracts and consolidates memories from a completed session.
 
 ## References
