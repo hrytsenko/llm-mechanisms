@@ -143,11 +143,11 @@ Wrapping the model into an agent, driving its loop, and curating its context.
 Giving the agent actions and expertise, and delegating focused subtasks.
 
 - **Tools**\
-  Tools are the capabilities the harness gives the model so it can act.
+  A tool is a capability that lets the model act.
 - **Skills**\
-  A skill is a package of on-demand instructions to carry out a domain-specific task.
+  A skill is packaged expertise to carry out a domain-specific task.
 - **Subagents**\
-  Subagents are separate agents that a parent agent spawns to handle a focused subtask.
+  A subagent is a separate agent to handle a focused subtask.
 
 ---
 

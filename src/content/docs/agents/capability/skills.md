@@ -1,24 +1,23 @@
 ---
 title: "Skills"
-description: "A skill is a package of on-demand instructions to carry out a domain-specific task."
+description: "A skill is packaged expertise to carry out a domain-specific task."
 tier: situational
 sidebar:
   order: 2
 ---
 
-A skill is a package of on-demand instructions to carry out a domain-specific task.
+A skill is packaged expertise to carry out a domain-specific task.
 
-A skill has three layers, loaded through progressive disclosure: metadata with a trigger that tells the model when to invoke it, loaded at startup; a body of instructions, loaded when the model decides the skill applies; and bundled resources, loaded only when the task requires them. Until it is needed, a skill costs almost nothing, which lets it carry deep domain knowledge while keeping the context small.
+The expertise comes in two forms that divide the work: instructions, which every skill has, and scripts, which are optional. Instructions are semantic: they steer the model through the parts of the task that need judgment, and the model interprets them in each case. Scripts are deterministic: they carry out the steps that need no judgment, and the model needs only their output, not their code.
 
 ## Considerations
 
-- Write the description to tell the model when to trigger the skill, not to summarize what it contains.
-- Structure the body and resources so progressive disclosure loads as little as possible until it is needed.
-- Use bundled scripts for deterministic steps, so the model gets their output without spending context on the code.
+- Split long instructions into separate files — the model loads only what the task needs.
+- Review skills before installing them — the model follows their instructions and runs their scripts.
 
 ## Specifics
 
-- Anthropic discovers skills from user and project skill directories on the filesystem and lets you govern which skills are available.
+- Anthropic discovers skills from user and project skill directories on the filesystem.
 - OpenAI materializes skills into the agent's sandbox from a local directory or a Git repository.
 - Google loads skills programmatically and combines them into toolsets provided to the model as tools.
 
