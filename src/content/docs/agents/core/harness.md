@@ -1,12 +1,12 @@
 ---
 title: "Harness"
-description: "The agent harness is everything around the model that lets it complete tasks."
+description: "The agent harness wraps the model with everything that lets it complete tasks."
 tier: foundational
 sidebar:
   order: 1
 ---
 
-The agent harness is everything around the model that lets it complete tasks.
+The agent harness wraps the model with everything that lets it complete tasks.
 
 The harness manages conversation and context, preserves sessions and memory, invokes tools and spawns subagents, and imposes controls and guardrails — each a mechanism of its own, owned by the harness. Every component encodes an assumption about what the model cannot do on its own, so the central design question is harness thickness: how much logic lives in the harness versus the model. Vendors ship harnesses as development kits, typically called agent SDKs.
 

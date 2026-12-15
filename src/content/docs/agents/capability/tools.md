@@ -1,12 +1,12 @@
 ---
 title: "Tools"
-description: "A tool is a capability that lets the model act."
+description: "Tools are capabilities that let the model act."
 tier: foundational
 sidebar:
   order: 1
 ---
 
-A tool is a capability that lets the model act.
+Tools are capabilities that let the model act.
 
 Tools fall into four categories by who ships them and where they run. Hosted tools ship with the platform and run on it, such as web search and code execution. Built-in tools ship with the harness and run in the agent environment, such as file search, file access, and shell commands. Custom tools ship with your application and also run in the agent environment. MCP tools ship from third parties and run in the agent's or a third-party environment. Tool output is model input: agent tools return structured, parseable results, which is why a dedicated search tool exists alongside a shell that could run the same command.
 

@@ -41,8 +41,8 @@ export default defineConfig({
 					items: [
 						{ label: 'Overview', slug: 'agents' },
 						group('Core', 'agents/core'),
-						group('Capability', 'agents/capability'),
 						group('State', 'agents/state'),
+						group('Capability', 'agents/capability'),
 						group('Control', 'agents/control'),
 						group('Runtime', 'agents/runtime'),
 					],

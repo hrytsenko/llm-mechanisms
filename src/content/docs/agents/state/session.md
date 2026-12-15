@@ -1,12 +1,12 @@
 ---
-title: "Session"
-description: "A session records conversation history across runs."
+title: "Sessions"
+description: "Sessions record conversation history across runs."
 tier: foundational
 sidebar:
   order: 1
 ---
 
-A session records conversation history across runs.
+Sessions record conversation history across runs.
 
 Harnesses persist sessions in local (disk) or remote (database) stores, which serve two primary scenarios: continuing (or resuming) a session to keep working with prior context, and forking a session to explore an alternative without losing the original.
 
@@ -23,7 +23,7 @@ Harnesses persist sessions in local (disk) or remote (database) stores, which se
 
 ## References
 
-- [Session | Anthropic](https://code.claude.com/docs/en/agent-sdk/sessions)
+- [Sessions | Anthropic](https://code.claude.com/docs/en/agent-sdk/sessions)
 - [Session storage | Anthropic](https://code.claude.com/docs/en/agent-sdk/session-storage)
-- [Session | OpenAI](https://openai.github.io/openai-agents-python/sessions/)
-- [Session | Google](https://adk.dev/sessions/session/)
+- [Sessions | OpenAI](https://openai.github.io/openai-agents-python/sessions/)
+- [Sessions | Google](https://adk.dev/sessions/session/)

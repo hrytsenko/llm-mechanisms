@@ -1,12 +1,12 @@
 ---
 title: "Skills"
-description: "A skill is packaged expertise to carry out a domain-specific task."
+description: "Skills are packaged expertise to carry out domain-specific tasks."
 tier: situational
 sidebar:
   order: 2
 ---
 
-A skill is packaged expertise to carry out a domain-specific task.
+Skills are packaged expertise to carry out domain-specific tasks.
 
 The expertise comes in two forms that divide the work: instructions, which every skill has, and scripts, which are optional. Instructions are semantic: they steer the model through the parts of the task that need judgment, and the model interprets them in each case. Scripts are deterministic: they carry out the steps that need no judgment, and the model needs only their output, not their code.
 

@@ -36,14 +36,10 @@ Mechanisms you use to call a model directly over its HTTP API.
 
 Assembling model inputs and controlling their handling.
 
-- **Context window**\
-  The context window limits the combined input and output tokens of a single request.
-- **Conversation state**\
-  Conversation state carries the previous turns of a conversation into the next request.
-- **Prompt caching**\
-  Prompt caching reuses a precomputed prompt prefix to reduce latency and cost.
-- **Token counting**\
-  Token counting measures a request's input tokens before it is sent.
+- **Context window** limits the combined input and output tokens of a single request.
+- **Conversation state** carries the previous turns of a conversation into the next request.
+- **Prompt caching** reuses a precomputed prompt prefix to reduce latency and cost.
+- **Token counting** measures a request's input tokens before it is sent.
 
 ---
 
@@ -53,12 +49,9 @@ Assembling model inputs and controlling their handling.
 
 Steering the model's reasoning and constraining its output.
 
-- **System instructions**\
-  System instructions are a high-authority channel for steering the model's reasoning.
-- **Internal reasoning**\
-  Internal reasoning lets the model think in hidden tokens before it answers.
-- **Structured outputs**\
-  Structured outputs constrain the model's response to a supplied schema.
+- **System instructions** are a high-authority channel for steering the model's reasoning.
+- **Internal reasoning** lets the model think in hidden tokens before it answers.
+- **Structured outputs** constrain the model's response to a supplied schema.
 
 ---
 
@@ -68,14 +61,10 @@ Steering the model's reasoning and constraining its output.
 
 Supplying specific content and accessing broad knowledge.
 
-- **File input**\
-  File input lets the model process files or use them as grounding.
-- **Vision input**\
-  Vision input lets the model reason over visual content such as images and PDFs.
-- **File search**\
-  File search lets the model retrieve from a body of documents and cite them.
-- **Web search**\
-  Web search lets the model ground its answer in live information.
+- **File input** lets the model process files or use them as grounding.
+- **Vision input** lets the model reason over visual content such as images and PDFs.
+- **File search** lets the model retrieve from a body of documents and cite them.
+- **Web search** lets the model ground its answer in live information.
 
 ---
 
@@ -85,12 +74,9 @@ Supplying specific content and accessing broad knowledge.
 
 Adding specific and generic model capabilities.
 
-- **Custom tools**\
-  Custom tools let the model ask the application to execute actions.
-- **MCP connectors**\
-  MCP connectors let the model use tools from remote MCP servers.
-- **Code execution**\
-  Code execution lets the model perform deterministic computations.
+- **Custom tools** let the model ask the application to execute actions.
+- **MCP connectors** let the model use tools from remote MCP servers.
+- **Code execution** lets the model perform deterministic computations.
 
 ---
 
@@ -100,12 +86,9 @@ Adding specific and generic model capabilities.
 
 Setting a runtime baseline and choosing execution modes.
 
-- **Error handling**\
-  Error handling covers the edge cases where the model cannot or won't answer.
-- **Output streaming**\
-  Output streaming exposes the model's output incrementally as it's generated.
-- **Batch processing**\
-  Batch processing runs a large set of requests asynchronously.
+- **Error handling** covers the edge cases where the model cannot or won't answer.
+- **Output streaming** exposes the model's output incrementally as it's generated.
+- **Batch processing** runs a large set of requests asynchronously.
 
 ---
 
@@ -113,11 +96,11 @@ Setting a runtime baseline and choosing execution modes.
 
 Mechanisms you use to create autonomous agents.
 
-- **Core**: wrapping the model into an agent, driving its loop, and curating its context.
-- **Capability**: giving the agent actions and expertise, and delegating focused subtasks.
-- **State**: recording a session and carrying knowledge across sessions.
-- **Control**: intercepting the agent's actions and validating its content.
-- **Runtime**: hosting the agent process, observing its operation, and isolating what it executes.
+- **Core**: wrapping the model into an agent.
+- **State**: persisting history and knowledge across runs.
+- **Capability**: giving the agent actions and expertise.
+- **Control**: intercepting the agent's actions and content.
+- **Runtime**: operating the agent and its environment.
 
 ---
 
@@ -125,29 +108,11 @@ Mechanisms you use to create autonomous agents.
 
 # Core
 
-Wrapping the model into an agent, driving its loop, and curating its context.
+Wrapping the model into an agent.
 
-- **Harness**\
-  The agent harness is everything around the model that lets it complete tasks.
-- **Loop**\
-  The agent loop alternates model decisions and actions until the task is done.
-- **Context**\
-  The context is the instructions and state the model receives to decide its next action.
-
----
-
-<!-- _header: Agents -->
-
-# Capability
-
-Giving the agent actions and expertise, and delegating focused subtasks.
-
-- **Tools**\
-  A tool is a capability that lets the model act.
-- **Skills**\
-  A skill is packaged expertise to carry out a domain-specific task.
-- **Subagents**\
-  A subagent is a separate agent to handle a focused subtask.
+- **Harness** wraps the model with everything that lets it complete tasks.
+- **Loop** alternates model decisions and actions until the task is done.
+- **Context** forms the model's input for deciding its next action.
 
 ---
 
@@ -155,12 +120,22 @@ Giving the agent actions and expertise, and delegating focused subtasks.
 
 # State
 
-Recording a session and carrying knowledge across sessions.
+Persisting history and knowledge across runs.
 
-- **Session**\
-  A session records conversation history across runs.
-- **Memory**\
-  Memory carries knowledge across sessions.
+- **Sessions** record conversation history across runs.
+- **Memory** carries knowledge across sessions.
+
+---
+
+<!-- _header: Agents -->
+
+# Capability
+
+Giving the agent actions and expertise.
+
+- **Tools** are capabilities that let the model act.
+- **Skills** are packaged expertise to carry out domain-specific tasks.
+- **Subagents** are separate agents to handle focused subtasks.
 
 ---
 
@@ -168,14 +143,11 @@ Recording a session and carrying knowledge across sessions.
 
 # Control
 
-Intercepting the agent's actions and validating its content.
+Intercepting the agent's actions and content.
 
-- **Hooks**\
-  Hooks are deterministic callbacks on agent actions.
-- **Guardrails**\
-  Guardrails are semantic checks on the model's input and output.
-- **Approvals**\
-  Approvals are human decisions on the model's chosen actions.
+- **Hooks** are deterministic callbacks on agent actions.
+- **Guardrails** are semantic checks on the model's input and output.
+- **Approvals** are human decisions on the model's chosen actions.
 
 ---
 
@@ -183,11 +155,8 @@ Intercepting the agent's actions and validating its content.
 
 # Runtime
 
-Hosting the agent process, observing its operation, and isolating what it executes.
+Operating the agent and its environment.
 
-- **Deployment**\
-  Deployment is the outer boundary around the whole agent, where its process runs.
-- **Telemetry**\
-  Telemetry is the operational signal an agent emits as traces, metrics, and logs.
-- **Sandbox**\
-  A sandbox is the inner boundary around the code and commands the agent executes.
+- **Deployment** is the outer boundary around the whole agent, where its process runs.
+- **Telemetry** is the operational signal an agent emits as traces, metrics, and logs.
+- **Sandbox** is the inner boundary around the code and commands the agent executes.
