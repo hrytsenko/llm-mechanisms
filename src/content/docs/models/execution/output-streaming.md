@@ -3,7 +3,7 @@ title: "Output streaming"
 description: "Output streaming exposes the model's output incrementally as it's generated."
 tier: situational
 sidebar:
-  order: 2
+  order: 1
 ---
 
 Output streaming exposes the model's output incrementally as it's generated.

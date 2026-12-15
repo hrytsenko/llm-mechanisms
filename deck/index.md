@@ -22,11 +22,11 @@ Each mechanism meets two checks:
 
 Mechanisms you use to call a model directly over its HTTP API.
 
-- **Prompting**: assembling model inputs and controlling their handling.
-- **Generation**: steering the model's reasoning and constraining its output.
-- **Grounding**: supplying specific content and accessing broad knowledge.
-- **Extension**: adding specific and generic model capabilities.
-- **Execution**: setting a runtime baseline and choosing execution modes.
+- **Prompting**: assembling model inputs.
+- **Generation**: controlling the model's answers.
+- **Grounding**: supplying external content.
+- **Extension**: enabling additional capabilities.
+- **Execution**: choosing execution modes.
 
 ---
 
@@ -34,11 +34,11 @@ Mechanisms you use to call a model directly over its HTTP API.
 
 # Prompting
 
-Assembling model inputs and controlling their handling.
+Assembling model inputs.
 
 - **Context window** limits the combined input and output tokens of a single request.
 - **Conversation state** carries the previous turns of a conversation into the next request.
-- **Prompt caching** reuses a precomputed prompt prefix to reduce latency and cost.
+- **Prompt caching** reuses a precomputed prefix to make later requests cheaper and faster.
 - **Token counting** measures a request's input tokens before it is sent.
 
 ---
@@ -47,11 +47,12 @@ Assembling model inputs and controlling their handling.
 
 # Generation
 
-Steering the model's reasoning and constraining its output.
+Controlling the model's answers.
 
-- **System instructions** are a high-authority channel for steering the model's reasoning.
+- **System instructions** steer the model's behavior with high authority.
 - **Internal reasoning** lets the model think in hidden tokens before it answers.
 - **Structured outputs** constrain the model's response to a supplied schema.
+- **Error handling** detects the edge cases where the model cannot or won't answer.
 
 ---
 
@@ -59,7 +60,7 @@ Steering the model's reasoning and constraining its output.
 
 # Grounding
 
-Supplying specific content and accessing broad knowledge.
+Supplying external content.
 
 - **File input** lets the model process files or use them as grounding.
 - **Vision input** lets the model reason over visual content such as images and PDFs.
@@ -72,7 +73,7 @@ Supplying specific content and accessing broad knowledge.
 
 # Extension
 
-Adding specific and generic model capabilities.
+Enabling additional capabilities.
 
 - **Custom tools** let the model ask the application to execute actions.
 - **MCP connectors** let the model use tools from remote MCP servers.
@@ -84,9 +85,8 @@ Adding specific and generic model capabilities.
 
 # Execution
 
-Setting a runtime baseline and choosing execution modes.
+Choosing execution modes.
 
-- **Error handling** covers the edge cases where the model cannot or won't answer.
 - **Output streaming** exposes the model's output incrementally as it's generated.
 - **Batch processing** runs a large set of requests asynchronously.
 

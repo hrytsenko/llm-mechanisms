@@ -3,7 +3,7 @@ title: "Batch processing"
 description: "Batch processing runs a large set of requests asynchronously."
 tier: situational
 sidebar:
-  order: 3
+  order: 2
 ---
 
 Batch processing runs a large set of requests asynchronously.

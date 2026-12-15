@@ -1,12 +1,12 @@
 ---
 title: "System instructions"
-description: "System instructions are a high-authority channel for steering the model's reasoning."
+description: "System instructions steer the model's behavior with high authority."
 tier: foundational
 sidebar:
   order: 1
 ---
 
-System instructions are a high-authority channel for steering the model's reasoning.
+System instructions steer the model's behavior with high authority.
 
 Model APIs expose system instructions as a separate top-level parameter. The model favors them over conflicting user messages, and because they sit at the front of the prompt and rarely change, they're a primary target for prompt caching.
 
