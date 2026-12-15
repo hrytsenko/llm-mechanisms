@@ -13,7 +13,7 @@ Across these mechanisms, each vendor leans a consistent way: **Anthropic toward 
 
 **Anthropic** ships a ready harness that runs outside your process and is configured rather than built: built-in tools and subagents, automatic compaction, and hooks that allow, deny, or ask. It works from the filesystem, loading context, skills, and memory from directories and writing sessions to disk.
 
-**OpenAI** runs the loop inside your process and gives each concern its own primitive to compose in code: guardrails, approvals, handoffs, and pluggable session stores. Runs serialize and resume, and the same agent definition carries from a local run to a sandbox to a hosted backend.
+**OpenAI** runs the loop inside your process and gives each concern its own primitive to compose in code: guardrails, approvals, handoffs, and pluggable session stores. Runs serialize and resume, and the sandbox splits off from the harness as a separate environment.
 
 **Google** prescribes the structure: the session is an event stream that state and context derive from, and multi-agent composition is explicit through graph workflows of agents and deterministic nodes. Around it sits a broad ecosystem: a catalog of pre-built integrations and managed runtimes.
 

@@ -158,6 +158,6 @@ Intercepting the agent's actions and content.
 
 Operating the agent and its environment.
 
-- **Deployment** is the outer boundary around the whole agent, where its process runs.
-- **Telemetry** is the operational signal an agent emits as traces, metrics, and logs.
-- **Sandbox** is the inner boundary around the code and commands the agent executes.
+- **Hosting** provides the infrastructure that runs the whole agent.
+- **Sandboxing** isolates the code and commands the agent executes.
+- **Telemetry** collects the traces, metrics, and logs the agent emits.
