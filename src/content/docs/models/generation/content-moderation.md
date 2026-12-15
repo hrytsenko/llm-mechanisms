@@ -1,7 +1,7 @@
 ---
 title: "Content moderation"
 description: "Content moderation screens the model's input and output for harmful content."
-tier: foundational
+tier: situational
 sidebar:
   order: 4
 ---
@@ -23,7 +23,6 @@ Moderation works in layers. The model declines requests that violate its usage p
 
 ## References
 
-- [Content moderation | Anthropic](https://platform.claude.com/docs/en/about-claude/use-case-guides/content-moderation)
-- [Refusals | Anthropic](https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback)
+- [Content moderation | Anthropic](https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback)
 - [Content moderation | OpenAI](https://developers.openai.com/api/docs/guides/moderation)
 - [Content moderation | Google](https://aistudio.google.com/docs/safety-settings)

@@ -13,9 +13,9 @@ Across these mechanisms, each vendor leans a consistent way: **Anthropic toward 
 
 **Anthropic** leaves control to the application: it resends the conversation, marks what to cache, and brings its own retrieval. Safety is the exception: safety classifiers are built in and refuse through a dedicated stop reason.
 
-**OpenAI** offers the most options and leaves the choice to you: implicit or explicit-only caching, schema or grammar-constrained tool inputs, a standalone moderation service, and an offline tokenizer next to the counting endpoint.
+**OpenAI** offers the most options and leaves the choice to you: implicit or explicit-only caching, schema or grammar-constrained tool inputs, standalone or inline moderation, and an offline tokenizer next to the counting endpoint.
 
-**Google** builds around multimodal input, accepting audio and video and counting tokens per modality. Elsewhere it leaves less to configure: caching is implicit only, and uploaded files expire automatically.
+**Google** builds around multimodal input, accepting audio and video and counting tokens per modality. Elsewhere it leaves more to the platform: caching is implicit only, and uploaded files expire automatically.
 
 ## Prompting
 
