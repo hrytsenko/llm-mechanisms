@@ -13,6 +13,7 @@ The input combines system instructions, tool definitions, conversation state, an
 ## Considerations
 
 - Keep the context small to avoid context rot and lost-in-the-middle degradation.
+- Set the output token limit with room for reasoning, and check for truncation.
 - Use compaction to stay within the window in long conversations.
 
 ## References
