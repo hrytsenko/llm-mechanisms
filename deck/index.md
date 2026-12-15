@@ -63,7 +63,7 @@ Controlling the model's answers.
 Supplying external content.
 
 - **File input** lets the model process files or use them as grounding.
-- **Vision input** lets the model reason over visual content such as images and PDFs.
+- **Multimodal input** lets the model reason over media content.
 - **File search** lets the model retrieve from a body of documents and cite them.
 - **Web search** lets the model ground its answer in live information.
 
@@ -77,7 +77,7 @@ Enabling additional capabilities.
 
 - **Custom tools** let the model ask the application to execute actions.
 - **MCP connectors** let the model use tools from remote MCP servers.
-- **Code execution** lets the model perform deterministic computations.
+- **Code execution** lets the model perform computations.
 
 ---
 

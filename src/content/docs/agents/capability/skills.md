@@ -24,5 +24,5 @@ The expertise comes in two forms that divide the work: instructions, which every
 ## References
 
 - [Skills | Anthropic](https://code.claude.com/docs/en/agent-sdk/skills)
-- [Sandbox concepts | OpenAI](https://openai.github.io/openai-agents-python/sandbox/guide/#capabilities)
+- [Sandbox | OpenAI](https://openai.github.io/openai-agents-python/sandbox/guide/#capabilities)
 - [Skills | Google](https://adk.dev/skills/)
