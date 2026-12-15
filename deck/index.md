@@ -87,7 +87,8 @@ Enabling additional capabilities.
 
 Choosing execution modes.
 
-- **Output streaming** exposes the model's output incrementally as it's generated.
+- **Output streaming** exposes the model's output incrementally.
+- **Background processing** runs a single request asynchronously.
 - **Batch processing** runs a large set of requests asynchronously.
 
 ---
