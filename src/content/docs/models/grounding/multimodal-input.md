@@ -13,14 +13,14 @@ Under the hood, models use native vision on images (common formats include JPEG,
 ## Considerations
 
 - Use the resolution lever to trade tokens for fidelity.
-- Requests are subject to limits on image count, PDF pages and size, and media length.
-- PDF is the only document format with visual understanding; other formats fall back to text.
+- Requests are subject to limits on media count, size, and length.
+- Send documents as PDF when their layout or visuals matter.
 
 ## Specifics
 
 - Anthropic accepts images and PDFs, with no lever to trade quality for cost.
 - OpenAI accepts images and PDFs with quality controls, as well as audio.
-- Google accepts images and PDFs with quality controls, as well as audio and video.
+- Google accepts images, PDFs, and Office documents with quality controls, as well as audio and video.
 
 ## References
 
@@ -29,5 +29,6 @@ Under the hood, models use native vision on images (common formats include JPEG,
 - [Vision | OpenAI](https://developers.openai.com/api/docs/guides/images-vision)
 - [Audio | OpenAI](https://developers.openai.com/api/docs/guides/audio-understanding)
 - [Vision | Google](https://aistudio.google.com/docs/image-understanding)
+- [Documents | Google](https://aistudio.google.com/docs/document-processing)
 - [Audio | Google](https://aistudio.google.com/docs/audio)
 - [Video | Google](https://aistudio.google.com/docs/video-understanding)

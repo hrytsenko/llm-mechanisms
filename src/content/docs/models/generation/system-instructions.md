@@ -8,7 +8,7 @@ sidebar:
 
 System instructions steer the model's behavior with high authority.
 
-Model APIs expose system instructions as a separate top-level parameter. The model favors them over conflicting user messages, and because they sit at the front of the prompt and rarely change, they're a primary target for prompt caching.
+Model APIs accept system instructions as a top-level parameter or as privileged messages in the conversation. The model favors them over conflicting user messages. Stable instructions at the front of the prompt are a primary target for prompt caching, while instructions added later steer the model without breaking the cache.
 
 ## Considerations
 
@@ -17,8 +17,8 @@ Model APIs expose system instructions as a separate top-level parameter. The mod
 
 ## Specifics
 
-- Anthropic and Google accept system instructions mid-conversation, which steer the model without breaking prompt caching.
-- OpenAI offers both top-level and developer instructions to steer the model, but only the latter work with prompt caching on its newest models.
+- Anthropic and Google take stable instructions as a top-level parameter and add later ones in the conversation.
+- OpenAI expects stable instructions in an opening developer message and applies top-level ones only to the current request, outside the cache.
 
 ## References
 

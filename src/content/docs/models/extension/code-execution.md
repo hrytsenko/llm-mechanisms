@@ -17,9 +17,9 @@ As a server-side tool, it runs in the platform's sandbox, isolated from your own
 
 ## Specifics
 
-- Anthropic bills execution time per container-hour.
-- OpenAI bills each container session by memory size.
-- Google charges nothing beyond tokens.
+- Anthropic offers sandbox reuse and bills execution time per container-hour.
+- OpenAI offers sandbox reuse and bills each container session by memory size.
+- Google offers no sandbox reuse and charges nothing beyond tokens.
 
 ## References
 

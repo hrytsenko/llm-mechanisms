@@ -13,13 +13,14 @@ The cached prefix is the stable head of the prompt — system instructions, tool
 ## Considerations
 
 - Prefixes below a model-specific minimum (0.5K–4K tokens) aren't cached.
+- Skip cache writes on one-off prompts, since writes cost more than regular input.
 - Extend cache retention when requests are spaced beyond the idle window.
 
 ## Specifics
 
 - Anthropic caches only on request, either for the whole prompt or up to explicit breakpoints.
 - OpenAI caches by default, with an optional explicit-only mode.
-- Google caches by default, with a fee for cache writes on its newest models.
+- Google caches by default, without explicit breakpoints.
 
 ## References
 
