@@ -161,3 +161,14 @@ Operating the agent and its environment.
 - **Hosting** provides the infrastructure that runs the whole agent.
 - **Sandboxing** isolates the code and commands the agent executes.
 - **Telemetry** collects the traces, metrics, and logs the agent emits.
+
+---
+
+# Read on
+
+Each mechanism page at [hrytsenko.github.io/llm-mechanisms](https://hrytsenko.github.io/llm-mechanisms/) gives:
+
+- A brief explanation of the mechanism.
+- **Considerations** on using the mechanism in practice.
+- **Specifics** on how the vendors' implementations differ.
+- **References** to each vendor's guide on the mechanism.

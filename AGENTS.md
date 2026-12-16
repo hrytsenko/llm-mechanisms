@@ -22,7 +22,7 @@ The trends page has one section per version, newest first, headed like "As of No
 
 ## Deck
 
-The deck presents the site, which people then read on their own. It opens with the scope checks. For each catalog, it has a slide that lists the groups, then a slide for each group, in sidebar order, with the definition of each mechanism. Tiers, tendencies, and trends stay on the site. A slide is not a copy of a page but serves the presentation: it can reword, summarize, and reorder the content, but it cannot contradict or extend it. When a slide needs something that the site does not say, the site changes first, and when the site changes, the slides that depend on it change too.
+The deck presents the site, which people then read on their own. It opens with the scope checks. For each catalog, it has a slide that lists the groups, then a slide for each group, in sidebar order, with the definition of each mechanism. It closes with a slide that links to the site and outlines what a mechanism page gives. Tiers, tendencies, and trends stay on the site. A slide is not a copy of a page but serves the presentation: it can reword, summarize, and reorder the content, but it cannot contradict or extend it. When a slide needs something that the site does not say, the site changes first, and when the site changes, the slides that depend on it change too.
 
 ## Prose
 
