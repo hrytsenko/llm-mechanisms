@@ -8,18 +8,18 @@ sidebar:
 
 The agent harness wraps the model with everything that lets it complete tasks.
 
-The harness manages conversation and context, preserves sessions and memory, invokes tools and spawns subagents, and imposes controls and guardrails — each a mechanism of its own, owned by the harness. Every component encodes an assumption about what the model cannot do on its own, so the central design question is harness thickness: how much logic lives in the harness versus the model. Vendors ship harnesses as development kits, typically called agent SDKs.
+The harness manages the loop and context, preserves sessions and memory, invokes tools and spawns subagents, and imposes controls and guardrails — each a mechanism of its own, owned by the harness. Vendors ship harnesses as development kits, typically called agent SDKs.
 
 ## Considerations
 
 - Prefer the harness's built-in capabilities and conventions — models are often trained against them.
-- Revisit custom scaffolding as models and harnesses improve — remove what the model now handles and replace the rest with built-ins.
+- Revisit custom scaffolding as models improve — remove what they now handle.
 
 ## Specifics
 
-- Anthropic ships a complete harness you configure with code or specifications.
-- OpenAI ships a model-native harness composed from primitives, with code-first configuration.
-- Google ships a framework with prescribed structure and a mature ecosystem.
+- Anthropic ships a complete harness that runs outside your process, configured with code or specifications.
+- OpenAI ships a model-native harness that runs inside your process, composed from primitives in code.
+- Google ships a framework that runs inside your process, with prescribed structure and a mature ecosystem.
 
 ## References
 
