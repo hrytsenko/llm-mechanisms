@@ -1,7 +1,6 @@
 ---
 title: "Telemetry"
 description: "Telemetry collects the traces, metrics, and logs the agent emits."
-tier: foundational
 sidebar:
   order: 3
 ---

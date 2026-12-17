@@ -1,7 +1,6 @@
 ---
 title: "Tools"
 description: "Tools are capabilities that let the model act."
-tier: foundational
 sidebar:
   order: 1
 ---

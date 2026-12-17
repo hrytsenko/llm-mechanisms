@@ -1,7 +1,6 @@
 ---
 title: "Multimodal input"
 description: "Multimodal input lets the model reason over media content."
-tier: situational
 sidebar:
   order: 2
 ---

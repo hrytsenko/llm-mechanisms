@@ -1,7 +1,6 @@
 ---
 title: "Approvals"
 description: "Approvals are human decisions on the model's chosen actions."
-tier: situational
 sidebar:
   order: 3
 ---

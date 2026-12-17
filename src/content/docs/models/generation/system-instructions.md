@@ -1,7 +1,6 @@
 ---
 title: "System instructions"
 description: "System instructions steer the model's behavior with high authority."
-tier: foundational
 sidebar:
   order: 1
 ---

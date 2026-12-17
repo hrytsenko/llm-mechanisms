@@ -1,7 +1,6 @@
 ---
 title: "Output streaming"
 description: "Output streaming exposes the model's output incrementally."
-tier: situational
 sidebar:
   order: 1
 ---

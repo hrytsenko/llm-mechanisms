@@ -1,7 +1,6 @@
 ---
 title: "MCP connectors"
 description: "MCP connectors let the model use tools from remote MCP servers."
-tier: situational
 sidebar:
   order: 2
 ---

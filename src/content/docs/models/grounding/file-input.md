@@ -1,7 +1,6 @@
 ---
 title: "File input"
 description: "File input lets the model process files or use them as grounding."
-tier: situational
 sidebar:
   order: 1
 ---

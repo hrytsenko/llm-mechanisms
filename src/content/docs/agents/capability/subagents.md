@@ -1,7 +1,6 @@
 ---
 title: "Subagents"
 description: "Subagents are separate agents to handle focused subtasks."
-tier: situational
 sidebar:
   order: 3
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Background processing"
 description: "Background processing runs a single request asynchronously."
-tier: situational
 sidebar:
   order: 2
 ---

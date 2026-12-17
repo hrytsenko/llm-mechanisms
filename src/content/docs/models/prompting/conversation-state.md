@@ -1,7 +1,6 @@
 ---
 title: "Conversation state"
 description: "Conversation state carries the previous turns of a conversation into the next request."
-tier: foundational
 sidebar:
   order: 2
 ---

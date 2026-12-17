@@ -1,7 +1,6 @@
 ---
 title: "Custom tools"
 description: "Custom tools let the model ask the application to execute actions."
-tier: situational
 sidebar:
   order: 1
 ---

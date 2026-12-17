@@ -1,7 +1,6 @@
 ---
 title: "Content moderation"
 description: "Content moderation screens the model's input and output for harmful content."
-tier: situational
 sidebar:
   order: 4
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Hooks"
 description: "Hooks are deterministic callbacks on agent actions."
-tier: foundational
 sidebar:
   order: 1
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Memory"
 description: "Memory carries knowledge across sessions."
-tier: situational
 sidebar:
   order: 2
 ---

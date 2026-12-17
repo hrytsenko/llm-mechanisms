@@ -1,7 +1,6 @@
 ---
 title: "Token counting"
 description: "Token counting measures a request's input tokens before it is sent."
-tier: situational
 sidebar:
   order: 4
 ---

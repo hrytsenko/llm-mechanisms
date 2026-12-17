@@ -1,7 +1,6 @@
 ---
 title: "Structured outputs"
 description: "Structured outputs constrain the model's response to a supplied schema."
-tier: situational
 sidebar:
   order: 3
 ---

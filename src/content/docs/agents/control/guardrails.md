@@ -1,7 +1,6 @@
 ---
 title: "Guardrails"
 description: "Guardrails are semantic checks on the model's input and output."
-tier: situational
 sidebar:
   order: 2
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Context window"
 description: "The context window limits the combined input and output tokens of a single request."
-tier: foundational
 sidebar:
   order: 1
 ---

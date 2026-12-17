@@ -5,8 +5,8 @@ import starlight from '@astrojs/starlight';
 const repo = 'https://github.com/hrytsenko/llm-mechanisms';
 
 /**
- * A sidebar group listing the terms in one directory.
- * Terms are ordered by `sidebar.order` in their frontmatter.
+ * A sidebar group listing the mechanisms in one directory.
+ * Mechanisms are ordered by `sidebar.order` in their frontmatter.
  * @param {string} label
  * @param {string} directory
  */
@@ -22,7 +22,6 @@ export default defineConfig({
 			description:
 				'Fundamental mechanisms for building with models and agents, compared across Anthropic, OpenAI, and Google.',
 			social: [{ icon: 'github', label: 'GitHub', href: repo }],
-			components: { PageTitle: './src/components/PageTitle.astro' },
 			customCss: ['./src/styles/custom.css'],
 			sidebar: [
 				{

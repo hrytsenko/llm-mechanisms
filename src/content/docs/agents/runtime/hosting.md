@@ -1,7 +1,6 @@
 ---
 title: "Hosting"
 description: "Hosting provides the infrastructure that runs the whole agent."
-tier: foundational
 sidebar:
   order: 1
 ---

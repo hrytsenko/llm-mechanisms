@@ -1,7 +1,6 @@
 ---
 title: "Harness"
 description: "The agent harness wraps the model with everything that lets it complete tasks."
-tier: foundational
 sidebar:
   order: 1
 ---

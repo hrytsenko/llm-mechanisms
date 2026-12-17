@@ -1,7 +1,6 @@
 ---
 title: "Code execution"
 description: "Code execution lets the model perform computations."
-tier: situational
 sidebar:
   order: 3
 ---

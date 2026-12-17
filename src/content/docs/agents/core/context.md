@@ -1,7 +1,6 @@
 ---
 title: "Context"
 description: "The context forms the model's input for deciding its next action."
-tier: foundational
 sidebar:
   order: 3
 ---

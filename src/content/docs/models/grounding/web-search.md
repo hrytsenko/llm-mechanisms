@@ -1,7 +1,6 @@
 ---
 title: "Web search"
 description: "Web search lets the model ground its answer in live information."
-tier: situational
 sidebar:
   order: 4
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Loop"
 description: "The agent loop alternates model decisions and actions until the task is done."
-tier: foundational
 sidebar:
   order: 2
 ---

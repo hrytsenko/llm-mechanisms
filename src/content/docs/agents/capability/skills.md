@@ -1,7 +1,6 @@
 ---
 title: "Skills"
 description: "Skills are packaged expertise to carry out domain-specific tasks."
-tier: situational
 sidebar:
   order: 2
 ---

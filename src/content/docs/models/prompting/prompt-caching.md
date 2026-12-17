@@ -1,7 +1,6 @@
 ---
 title: "Prompt caching"
 description: "Prompt caching reuses a precomputed prefix to make later requests cheaper and faster."
-tier: situational
 sidebar:
   order: 3
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Sandboxing"
 description: "Sandboxing isolates the code and commands the agent executes."
-tier: situational
 sidebar:
   order: 2
 ---

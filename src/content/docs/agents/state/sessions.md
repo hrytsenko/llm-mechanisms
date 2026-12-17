@@ -1,7 +1,6 @@
 ---
 title: "Sessions"
 description: "Sessions record conversation history across runs."
-tier: foundational
 sidebar:
   order: 1
 ---

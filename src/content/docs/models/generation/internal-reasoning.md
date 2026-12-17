@@ -1,7 +1,6 @@
 ---
 title: "Internal reasoning"
 description: "Internal reasoning lets the model think in hidden tokens before it answers."
-tier: situational
 sidebar:
   order: 2
 ---
