@@ -7,21 +7,25 @@ sidebar:
 
 File search lets the model retrieve from a body of documents and cite them.
 
-Under the hood, file search requires machinery for document chunking, embedding, and indexing, either hosted by the platform or run by your own retrieval system. Only the relevant chunks are fetched at query time, so the corpus can far exceed the context window.
+Documents are split into chunks, and an embedding model turns each chunk into a vector in an index; at query time, the query is embedded too, and only the closest chunks reach the context, so the corpus can far exceed the context window. The platform hosts this pipeline in a store, or your own retrieval system runs it, and the answer cites the documents behind its claims.
 
 ## Considerations
 
-- Hosted stores price indexing and storage; with your own retrieval, the cost is your infrastructure.
+- With your own retrieval, embed queries with the same model and settings as the corpus, and re-embed the corpus when you change models.
+- Hosted stores charge for some mix of indexing, storage, and searches; with your own retrieval, the cost is your infrastructure.
 - For zero data retention, run your own retrieval instead of a hosted store.
 
 ## Specifics
 
-- Anthropic offers no hosted store; you supply retrieval and pass results back.
+- Anthropic offers no hosted store or embedding model; you pass back your own retrieval results and opt in to citations.
 - OpenAI returns file citations by default, but not the retrieved chunk text unless you request it.
-- Google can't combine file search with other grounding tools, such as Google Search or URL context, in one request.
+- Google can't combine file search with other grounding tools, such as Google Search, in one request.
 
 ## References
 
 - [Search results | Anthropic](https://platform.claude.com/docs/en/build-with-claude/search-results)
+- [Embeddings | Anthropic](https://platform.claude.com/docs/en/build-with-claude/embeddings)
 - [File search | OpenAI](https://developers.openai.com/api/docs/guides/tools-file-search)
+- [Embeddings | OpenAI](https://developers.openai.com/api/docs/guides/embeddings)
 - [File search | Google](https://aistudio.google.com/docs/file-search)
+- [Embeddings | Google](https://aistudio.google.com/docs/embeddings)
