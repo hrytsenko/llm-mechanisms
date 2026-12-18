@@ -18,7 +18,7 @@ Platforms provide a server-side web search tool that returns results with source
 
 - Anthropic provides a web fetch tool, but it can only retrieve URLs that already appear in the conversation context.
 - OpenAI separates what it cited (inline citations) from what it consulted (an opt-in list of every URL looked at).
-- Google grounding requires rendering its widget from returned HTML in production, which can rule out grounding on non-HTML surfaces.
+- Google requires showing its unmodified HTML widget with every grounded answer, which can rule out non-HTML surfaces.
 
 ## References
 
