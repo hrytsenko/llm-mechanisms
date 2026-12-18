@@ -52,6 +52,7 @@ Controlling the model's answers.
 - **System instructions** steer the model's behavior with high authority.
 - **Internal reasoning** lets the model think in hidden tokens before it answers.
 - **Structured outputs** constrain the model's response to a supplied schema.
+- **Typed decisions** answer a closed question with a probability for each option.
 - **Content moderation** screens the model's input and output for harmful content.
 
 ---
